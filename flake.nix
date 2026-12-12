@@ -43,13 +43,13 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-cpp-sdk = {
-      url = "github:logos-co/logos-cpp-sdk/3bf5365c5412f89bbbf30e3f46237cd68cff0599";
+      url = "github:logos-co/logos-cpp-sdk/05e14426d73e798d4e000e1e8e47372b0fb40f37";
       inputs.logos-nix.follows = "logos-nix";
       inputs.logos-protocol.follows = "logos-protocol";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-view-module-runtime = {
-      url = "github:logos-co/logos-view-module-runtime/a04b4630d12e1e4f5327976b3263698b64f22675";
+      url = "github:logos-co/logos-view-module-runtime/9b8201cc0f516c3b836e2099e6ba2b001023932d";
       inputs.logos-cpp-sdk.follows = "logos-cpp-sdk";
       inputs.logos-nix.follows = "logos-nix";
       inputs.logos-plugin-qt.follows = "logos-plugin-qt";
@@ -65,13 +65,13 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-module = {
-      url = "github:logos-co/logos-module/ceee1e35649cc938c213515c672fa40df0a32469";
+      url = "github:logos-co/logos-module/a6ac9bd1fd291df3d024898616e286096fb4048d";
       inputs.logos-nix.follows = "logos-nix";
       inputs.logos-package.follows = "logos-package";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-liblogos = {
-      url = "github:logos-co/logos-liblogos/96032559b0b84c2f30531a6f5103dc2439c0e476";
+      url = "github:logos-co/logos-liblogos/af19e519c9b579a1dab86e8dc3960925fc28b526";
       inputs.logos-capability-module.follows = "logos-capability-module";
       inputs.logos-cpp-sdk.follows = "logos-cpp-sdk";
       inputs.logos-module.follows = "logos-module";
@@ -85,7 +85,7 @@
       inputs.process-stats.follows = "process-stats";
     };
     logos-logoscore-cli = {
-      url = "github:logos-co/logos-logoscore-cli/cf4792bb3ef9678fede12d8b4635bd09347b9cac";
+      url = "github:logos-co/logos-logoscore-cli/fb59b86edcf33548c3f73c55cce20921919f281c";
       inputs.logos-capability-module.follows = "logos-capability-module";
       inputs.logos-cpp-sdk.follows = "logos-cpp-sdk";
       inputs.logos-liblogos.follows = "logos-liblogos";
@@ -102,29 +102,28 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-capability-module = {
-      url = "github:logos-co/logos-capability-module/eec51d344bf22068538c3649aab787d49ad9d670";
+      url = "github:logos-co/logos-capability-module/0edae0eed8f7475f8e48e0202388f968865b2736";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-intents-module = {
-      url = "github:logos-co/logos-intents-module/d28b816c67ad137dc99e3462d4671bc70c9dc451";
+      url = "github:logos-co/logos-intents-module/76b1901b9dd6d76991ba58c1bdae78708354a8b8";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-package = {
-      url = "github:logos-co/logos-package/e8aa6ef073729e27eea3a6672549c2bc47f9498f";
+      url = "github:logos-co/logos-package/4bdd9041ebfbd06c2b22134afdcd27fce8a43f3c";
       inputs.logos-nix.follows = "logos-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-plugin-qt = {
-      url = "github:logos-co/logos-plugin-qt/2d36a08819b8df36094036d02d130aa4bd3a6132";
+      url = "github:logos-co/logos-plugin-qt/98519c78ec2130fc3dabf61931e65f1fff008012";
       inputs.logos-module.follows = "logos-module";
       inputs.logos-nix.follows = "logos-nix";
       inputs.logos-protocol.follows = "logos-protocol";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-module-builder = {
-      url = "github:logos-co/logos-module-builder/76f0a7e1f6d4356ca505dcd9151f570f3676c689";
+      url = "github:logos-co/logos-module-builder/c1572d8fab858151e2547c752a856dc96215c290";
       inputs.logos-cpp-sdk.follows = "logos-cpp-sdk";
-      inputs.logos-design-system.follows = "logos-design-system";
       inputs.logos-module.follows = "logos-module";
       inputs.logos-nix.follows = "logos-nix";
       inputs.logos-plugin-core.follows = "logos-plugin-qt";
@@ -132,19 +131,18 @@
       inputs.logos-protocol.follows = "logos-protocol";
       inputs.logos-qt-sdk.follows = "logos-qt-sdk";
       inputs.logos-rust-sdk.follows = "logos-rust-sdk";
-      inputs.logos-standalone-app.follows = "logos-standalone-app";
       inputs.logos-view-module.follows = "logos-view-module";
       inputs.logos-view-module-runtime.follows = "logos-view-module-runtime";
       inputs.nix-bundle-lgx.follows = "nix-bundle-lgx";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nix-bundle-dir = {
-      url = "github:logos-co/nix-bundle-dir/7d0d6a7727eb4adaf5c9113bd4d357a4359d20fc";
+      url = "github:logos-co/nix-bundle-dir/66d7f61792c4be0b7e3e6b9890dc1d58f52a4beb";
       inputs.logos-nix.follows = "logos-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nix-bundle-lgx = {
-      url = "github:logos-co/nix-bundle-lgx/c2360a62ba0a948aafa75b86bd93bf8b95b1a5a2";
+      url = "github:logos-co/nix-bundle-lgx/e65d38263f2e1e6bca274d676684350b0fb54185";
       inputs.logos-nix.follows = "logos-nix";
       inputs.logos-package.follows = "logos-package";
       inputs.nix-bundle-dir.follows = "nix-bundle-dir";
@@ -174,10 +172,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-basecamp = {
-      url = "github:logos-co/logos-basecamp/63c1643f973df2149219f73f9e2505427784b05d";
+      url = "github:logos-co/logos-basecamp/a1a7fca5678a44c88a3834b92987a38e25318358";
       inputs.logos-capability-module.follows = "logos-capability-module";
       inputs.logos-cpp-sdk.follows = "logos-cpp-sdk";
       inputs.logos-design-system.follows = "logos-design-system";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-liblogos.follows = "logos-liblogos";
       inputs.logos-module.follows = "logos-module";
       inputs.logos-modules-state-module.follows = "logos-modules-state-module";
@@ -202,22 +201,25 @@
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-accounts-ui = {
-      url = "github:logos-co/logos-accounts-ui/026565ee83587368ed07f64a6614bde2663f8869";
+      url = "github:logos-co/logos-accounts-ui/eac75c27b3ac3615dd8dcf2ecf84fb2c8bea0202";
+      inputs.lez_core.follows = "logos-execution-zone-module";
+      inputs.libp2p_module.follows = "logos-libp2p-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-chat-module = {
-      url = "github:logos-co/logos-chat-module/0ef339ea97b12404b2e3f631ec6aaaa45acc52b3";
+      url = "github:logos-co/logos-chat-module/164f51092824ae5a3b06a6496b199cbeae7a13d1";
       inputs.logos-delivery-module.follows = "logos-delivery-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-chat-ui = {
-      url = "github:logos-co/logos-chat-ui/15c16ca4ad48efe63993daa0765cac8ca9f7c36d";
+      url = "github:logos-co/logos-chat-ui/0399b0d26ccc4f1d383df9b721284a30ca007c02";
       inputs.chat_module.follows = "logos-chat-module";
       inputs.logos-delivery-module.follows = "logos-delivery-module";
+      inputs.logos-design-system.follows = "logos-design-system";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-package-manager = {
-      url = "github:logos-co/logos-package-manager/30b3a3f8a4f05d99e6b377fb40e02018c101882b";
+      url = "github:logos-co/logos-package-manager/88fd48e985fb566b2dfd50b1a5b69b3264a7125e";
       inputs.logos-nix.follows = "logos-nix";
       inputs.logos-package.follows = "logos-package";
       inputs.nix-bundle-appimage.follows = "nix-bundle-appimage";
@@ -225,7 +227,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-package-downloader = {
-      url = "github:logos-co/logos-package-downloader/010059417a3d70cbba508205071343f6eb118d1c";
+      url = "github:logos-co/logos-package-downloader/cbd930afc6154520edb38f1706d94bbe693b58d6";
       inputs.logos-nix.follows = "logos-nix";
       inputs.logos-package.follows = "logos-package";
       inputs.nix-bundle-appimage.follows = "nix-bundle-appimage";
@@ -233,36 +235,37 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-package-manager-module = {
-      url = "github:logos-co/logos-package-manager-module/6955a098b1c8a2e20e39b8e006eadcf7d87b6366";
+      url = "github:logos-co/logos-package-manager-module/a1a5caba057fb55eb0b69efa0b18047c10ffbe47";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.logos-package-manager.follows = "logos-package-manager";
     };
     logos-package-downloader-module = {
-      url = "github:logos-co/logos-package-downloader-module/c91d79d2c4c2f547aef495b84e26309074041ae5";
+      url = "github:logos-co/logos-package-downloader-module/7a0131ed98e8128b5ceafd1f86f684fa7a392773";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.logos-package-downloader.follows = "logos-package-downloader";
       inputs.modules_state.follows = "logos-modules-state-module";
       inputs.storage_module.follows = "logos-storage-module";
     };
     logos-package-manager-ui = {
-      url = "github:logos-co/logos-package-manager-ui/8b67bf0213596e021d441e5d1d43f857142003b6";
+      url = "github:logos-co/logos-package-manager-ui/11ab4734d2ffd19540e3e6168033bfbfcb070665";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.logos-package.follows = "logos-package";
       inputs.package_downloader.follows = "logos-package-downloader-module";
       inputs.package_manager.follows = "logos-package-manager-module";
     };
     logos-storage-module = {
-      url = "github:logos-co/logos-storage-module/7548f41ae189917d58c37f0fb6d3a2700b99f59b";
+      url = "github:logos-co/logos-storage-module/ecea43aed02afd33c30b13779d22c5e3d18b3936";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-storage-ui = {
-      url = "github:logos-co/logos-storage-ui/7b89afee451b6ee7b2efb6c7f48002e1752e4a3b";
+      url = "github:logos-co/logos-storage-ui/f5718d302519a802d4318ad746133ce9c0c9365f";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.nix-bundle-lgx.follows = "nix-bundle-lgx";
       inputs.storage_module.follows = "logos-storage-module";
     };
     logos-wallet-module = {
-      url = "github:logos-co/logos-wallet-module/f6f9c160410db824531f42dd8b27ccecd39ca589";
+      url = "github:logos-co/logos-wallet-module/d22562a9baaf33498e690e25c2e89f8b11f26796";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-wallet-ui = {
@@ -272,40 +275,40 @@
       inputs.wallet_module.follows = "logos-wallet-module";
     };
     logos-delivery-module = {
-      url = "github:logos-co/logos-delivery-module/7d2e057687c170e93a34f519d682b1d84294b2d1";
+      url = "github:logos-co/logos-delivery-module/30759be3d240d47af3cb7eb78a7af05ae040eb83";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.nix-bundle-lgx.follows = "nix-bundle-lgx";
     };
     logos-delivery-demo = {
-      url = "github:logos-co/logos-delivery-demo/2b6200d503fa0fc7466030b03d180c800f516081";
+      url = "github:logos-co/logos-delivery-demo/1c5099f2c80198127898950af9324e948d357dd4";
       inputs.delivery_module.follows = "logos-delivery-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-blockchain-module = {
-      url = "github:logos-blockchain/logos-blockchain-module/b2a19e46987cd96902ef5fbe6c6f2a78f26aa6cf";
+      url = "github:logos-blockchain/logos-blockchain-module/95abe74e184ea5b2b0bce6f1fea3e0ffcf52d3d6";
       inputs.logos-blockchain.follows = "logos-blockchain";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-blockchain-ui = {
-      url = "github:logos-blockchain/logos-blockchain-ui/efa2f0d5c7796c8545642b956caca2e7eded944d";
+      url = "github:logos-blockchain/logos-blockchain-ui/3b357ee914c248d25d3b8a93d118689e65a50594";
       inputs.blockchain_module.follows = "logos-blockchain-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.nix-bundle-lgx.follows = "nix-bundle-lgx";
       inputs.process-stats.follows = "process-stats";
     };
     logos-execution-zone-wallet-ui = {
-      url = "github:logos-blockchain/logos-execution-zone-wallet-ui/486379ec41ea0bd4e59cf3c82632429b0fed393b";
+      url = "github:logos-blockchain/logos-execution-zone-wallet-ui/1e5362ec0679562e7a07f5542e2cd2dcfba7a013";
       inputs.lez_core.follows = "logos-execution-zone-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.nix-bundle-lgx.follows = "nix-bundle-lgx";
     };
     logos-execution-zone-module = {
-      url = "github:logos-blockchain/logos-execution-zone-module/51a6fee385eedfdc65ba71f01447c5411a54bdf7";
+      url = "github:logos-blockchain/logos-execution-zone-module/5abb440364b73549b4c1787f6a3affd9f654f629";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.nix-bundle-lgx.follows = "nix-bundle-lgx";
     };
     logos-libp2p-module = {
-      url = "github:logos-co/logos-libp2p-module/322ccd11d199902d304cd7cb80514b465f54f0ff";
+      url = "github:logos-co/logos-libp2p-module/489044ba52b01930376a6439182e6a8a5d167a6e";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.openmetrics-module.follows = "openmetrics-module";
     };
@@ -320,7 +323,7 @@
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-design-system = {
-      url = "github:logos-co/logos-design-system/a4f30148197536547abc2d23594fe94f35e9b711";
+      url = "github:logos-co/logos-design-system/0d1210c960b1722b4e2944b7db6a2298304dd187";
       inputs.logos-nix.follows = "logos-nix";
       inputs.nix-bundle-appimage.follows = "nix-bundle-appimage";
       inputs.nix-bundle-dir.follows = "nix-bundle-dir";
@@ -339,16 +342,16 @@
       inputs.logos-liblogos.follows = "logos-liblogos";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    logos-rust-sdk.url = "github:logos-co/logos-rust-sdk/040e94e83873249dc5f27da8c2a01c3dcaaa630d";
+    logos-rust-sdk.url = "github:logos-co/logos-rust-sdk/263d1c42165b3eee99536de938186520ecb79e81";
     logos-logoscore-py = {
-      url = "github:logos-co/logos-logoscore-py/74cda3ef61fb64a016f9fc1bd047ed1a92d4898c";
+      url = "github:logos-co/logos-logoscore-py/c5dce76c1c23d1ac93f3cf65a35ae2eba8009861";
       inputs.logos-logoscore-cli.follows = "logos-logoscore-cli";
       inputs.logos-nix.follows = "logos-nix";
       inputs.logos-test-modules.follows = "logos-test-modules";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-test-modules = {
-      url = "github:logos-co/logos-test-modules/5d991467d585c9c19ba1168a0bd9159b8b9b1c55";
+      url = "github:logos-co/logos-test-modules/73a9f7c6e3388f954cb1be6491fc59f14ad607ae";
       inputs.logos-liblogos.follows = "logos-liblogos";
       inputs.logos-logoscore-cli.follows = "logos-logoscore-cli";
       inputs.logos-module-builder.follows = "logos-module-builder";
@@ -370,21 +373,21 @@
     };
     logos-evm-net-proxy.url = "github:logos-co/logos-evm-net-proxy/e2d0c01bf066d2a8cd085d6bdc04ab1263e00c42";
     logos-evm-keystore-module = {
-      url = "github:logos-co/logos-evm-keystore-module/1f3d62f306f0e4dc7e5d96d478f9770ab3713ce6";
+      url = "github:logos-co/logos-evm-keystore-module/9b924019f751a92ef844d7b08ccf2695e3a7e93b";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-evm-eth-rpc-module = {
-      url = "github:logos-co/logos-evm-eth-rpc-module/42cc465e0cbd748117a0af0cf983404348683335";
+      url = "github:logos-co/logos-evm-eth-rpc-module/46ff432dbd639350a9b5354f9aa88f133f113a66";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.modules_state.follows = "logos-modules-state-module";
       inputs.verified_proxy_module.follows = "logos-verified-proxy-module";
     };
     logos-evm-token-list-module = {
-      url = "github:logos-co/logos-evm-token-list-module/213e62853fe817bad02db8588b8be6ecd1e72211";
+      url = "github:logos-co/logos-evm-token-list-module/c73dce545378008ee9d08a91e5c4fa9f5e4433af";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-evm-uniswap-module = {
-      url = "github:logos-co/logos-evm-uniswap-module/cc677c301f45a00a1baac0358082df1fb271a650";
+      url = "github:logos-co/logos-evm-uniswap-module/e7f93898b682a776f5db49d8b28203731e952447";
       inputs.eth_rpc_module.follows = "logos-evm-eth-rpc-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
@@ -413,121 +416,135 @@
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-uniswap-backend = {
-      url = "github:logos-co/logos-uniswap-backend/b561baac2d32e7f9aa234c8529deb66eb344ec00";
+      url = "github:logos-co/logos-uniswap-backend/5e47c11cb9ac873276dcfa1733fac88732f06be2";
       inputs.eth_rpc_module.follows = "logos-evm-eth-rpc-module";
       inputs.evm_assets_module.follows = "logos-evm-assets-module";
       inputs.fee_module.follows = "logos-evm-fee-module";
       inputs.keystore_module.follows = "logos-evm-keystore-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
+      inputs.signer_manager_module.follows = "logos-signer-manager-module";
       inputs.token_list_module.follows = "logos-evm-token-list-module";
       inputs.tx_sender_module.follows = "logos-evm-tx-sender-module";
       inputs.uniswap_module.follows = "logos-evm-uniswap-module";
     };
     logos-evm-fee-module = {
-      url = "github:logos-co/logos-evm-fee-module/5bf49b768cf178d2e8c58267f17822060f813fbf";
+      url = "github:logos-co/logos-evm-fee-module/f45862ffca2eec996e451e45c67cd544e4ec2807";
       inputs.eth_rpc_module.follows = "logos-evm-eth-rpc-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-evm-assets-module = {
-      url = "github:logos-co/logos-evm-assets-module/3235e6bfaa63c85f5857591da290bb1631ece183";
+      url = "github:logos-co/logos-evm-assets-module/ff48baf8b812aec3c4a1536ac17e1fa10d3840e6";
       inputs.eth_rpc_module.follows = "logos-evm-eth-rpc-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-evm-tx-sender-module = {
-      url = "github:logos-co/logos-evm-tx-sender-module/47212238cbff99c842581573b12306331d97d8ae";
+      url = "github:logos-co/logos-evm-tx-sender-module/37629bbee2f5c27e3475807493df5fe23ec04193";
       inputs.eth_rpc_module.follows = "logos-evm-eth-rpc-module";
       inputs.fee_module.follows = "logos-evm-fee-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.signer_manager_module.follows = "logos-signer-manager-module";
     };
     logos-signer-manager-module = {
-      url = "github:logos-co/logos-signer-manager-module/80bc40ccbe6c689caadc736b3db2136bfbde1818";
+      url = "github:logos-co/logos-signer-manager-module/8ed1bd953ef41e16d28b247d8c9e673267d79412";
+      inputs.keycard_module.follows = "logos-keycard-module";
+      inputs.keycard_shell_module.follows = "logos-keycard-shell-module";
       inputs.keystore_module.follows = "logos-evm-keystore-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-evm-keystore-cli = {
-      url = "github:logos-co/logos-evm-keystore-cli/99b7af1f6fa02258c4de2275ed3a019c1235aaba";
+      url = "github:logos-co/logos-evm-keystore-cli/992547e92fddce55a5156b1b1636fea51520d549";
       inputs.keystore_module.follows = "logos-evm-keystore-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.signer_manager_module.follows = "logos-signer-manager-module";
     };
     logos-evm-keystore-ui = {
-      url = "github:logos-co/logos-evm-keystore-ui/f3fdc18f382887905c761312098203506e357c75";
+      url = "github:logos-co/logos-evm-keystore-ui/55148fa6351288beeee300626cdee11d89f6ba60";
       inputs.keystore_module.follows = "logos-evm-keystore-module";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.signer_manager_module.follows = "logos-signer-manager-module";
     };
     logos-evm-signer-cli = {
-      url = "github:logos-co/logos-evm-signer-cli/07929a33ec2d44901a1335064960d4a718b13ebe";
+      url = "github:logos-co/logos-evm-signer-cli/ade6b0db238b8ac5614fe83e21a4538d498abc61";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.signer_manager_module.follows = "logos-signer-manager-module";
       inputs.token_list_module.follows = "logos-evm-token-list-module";
     };
     logos-evm-signer-ui = {
-      url = "github:logos-co/logos-evm-signer-ui/05cf10b2039dd33da1134736280952274b3fc385";
+      url = "github:logos-co/logos-evm-signer-ui/56c343b7450051fc89b79f5ad7c1a1abc90e17d1";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.logos-tx-decoder.follows = "logos-tx-decoder";
       inputs.signer_manager_module.follows = "logos-signer-manager-module";
       inputs.token_list_module.follows = "logos-evm-token-list-module";
     };
     logos-eth-wallet-backend = {
-      url = "github:logos-co/logos-eth-wallet-backend/975774fe13a253463b4c1a08570b4aad20505bc8";
+      url = "github:logos-co/logos-eth-wallet-backend/cdc1f2fca6d6c3fe5987d600d389acf40143fb11";
       inputs.eth_rpc_module.follows = "logos-evm-eth-rpc-module";
       inputs.evm_assets_module.follows = "logos-evm-assets-module";
       inputs.fee_module.follows = "logos-evm-fee-module";
       inputs.keystore_module.follows = "logos-evm-keystore-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
+      inputs.signer_manager_module.follows = "logos-signer-manager-module";
       inputs.token_list_module.follows = "logos-evm-token-list-module";
       inputs.tx_sender_module.follows = "logos-evm-tx-sender-module";
     };
     logos-eth-wallet-ui = {
-      url = "github:logos-co/logos-eth-wallet-ui/81f86760371fd038fcabbbe49d2728aa062eab59";
+      url = "github:logos-co/logos-eth-wallet-ui/f2c22af1fb8e0ebd1cf53c5d8db017551ad88910";
       inputs.eth_rpc_module.follows = "logos-evm-eth-rpc-module";
       inputs.eth_wallet_backend.follows = "logos-eth-wallet-backend";
       inputs.evm_assets_module.follows = "logos-evm-assets-module";
       inputs.fee_module.follows = "logos-evm-fee-module";
       inputs.keystore_module.follows = "logos-evm-keystore-module";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.token_list_module.follows = "logos-evm-token-list-module";
       inputs.tx_sender_module.follows = "logos-evm-tx-sender-module";
     };
     logos-eth-rpc-ui = {
-      url = "github:logos-co/logos-eth-rpc-ui/d670fdf03597a06450b50668d1284b9f11f33aec";
+      url = "github:logos-co/logos-eth-rpc-ui/97cf673ac27d6353dc87b868db59cafa23ff9c57";
       inputs.eth_rpc_module.follows = "logos-evm-eth-rpc-module";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-token-list-ui = {
-      url = "github:logos-co/logos-token-list-ui/7fc7ba66f3ab609e3d6d5b2ebf237593d493700b";
+      url = "github:logos-co/logos-token-list-ui/32c97873b33b4a3e4fdd582173019929fef3f215";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.token_list_module.follows = "logos-evm-token-list-module";
     };
     logos-uniswap-ui = {
-      url = "github:logos-co/logos-uniswap-ui/69caca706845475f19c78202e3f5426ef11a7d5c";
+      url = "github:logos-co/logos-uniswap-ui/bc21c55383be6cf9a1d006bb950e32f4bd2c04be";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.uniswap_backend.follows = "logos-uniswap-backend";
     };
     logos-verified-proxy-module = {
-      url = "github:logos-co/logos-verified-proxy-module/f0cf1f45def716515bca735ff04deab565c4a962";
+      url = "github:logos-co/logos-verified-proxy-module/f8afe0b00c16670f211d15300b314fe102579e76";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.logos-nix.follows = "logos-nix";
     };
     logos-verified-proxy-ui = {
-      url = "github:logos-co/logos-verified-proxy-ui/28d4cdd7cbbe7f6819739c687105c725ca492da1";
+      url = "github:logos-co/logos-verified-proxy-ui/351a20f2de235c906c8df92d309a13832e630f70";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.nix-bundle-lgx.follows = "nix-bundle-lgx";
       inputs.verified_proxy_module.follows = "logos-verified-proxy-module";
     };
     logos-keycard-module = {
-      url = "github:logos-co/logos-keycard-module/719bad502210b6c08a066d3ece95c52048e2bea3";
+      url = "github:logos-co/logos-keycard-module/b810e623bc93045a1eb3379a94c807a304a70a37";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-keycard-ui = {
-      url = "github:logos-co/logos-keycard-ui/fbb4f1f6565389be12101a8fb1fc007cce34c82b";
+      url = "github:logos-co/logos-keycard-ui/49272364d02e5d4730a4a64902f35ffd8d9fe396";
       inputs.keycard_module.follows = "logos-keycard-module";
+      inputs.keycard_shell_module.follows = "logos-keycard-shell-module";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
+      inputs.signer_manager_module.follows = "logos-signer-manager-module";
     };
     logos-keycard-shell-module = {
-      url = "github:logos-co/logos-keycard-shell-module/b9c6b7c3323c231d05845736f841a2ed8cdbbe0d";
+      url = "github:logos-co/logos-keycard-shell-module/099d33c3670fe0f4de335b081b8981b017b49bef";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-keycard-shell-ui = {
@@ -536,85 +553,89 @@
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-monero-nix = {
-      url = "github:logos-co/logos-monero-nix/5f7ee441d0e3b823b423117d18750352ab68b0ff";
+      url = "github:logos-co/logos-monero-nix/f8aa90321fdd13170c9ab8c493e90839d14c34b4";
       inputs.logos-nix.follows = "logos-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-monerod-module = {
-      url = "github:logos-co/logos-monerod-module/246ff75bb1253478516bb47b041c47638c268a7d";
+      url = "github:logos-co/logos-monerod-module/ec5bc477d792bb2b913cbc82209d3cd7674acdb2";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.logos-monero-nix.follows = "logos-monero-nix";
     };
     logos-monerod-ui = {
-      url = "github:logos-co/logos-monerod-ui/634637ddf8daed02f13172bfa68dbde5bbcd9c0a";
+      url = "github:logos-co/logos-monerod-ui/f7db5f72ea287e6a2cd916e875fa2c849c43e08f";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.monerod_module.follows = "logos-monerod-module";
     };
     logos-monero-node-module = {
-      url = "github:logos-co/logos-monero-node-module/787cff16dad4b077e4601415a706874bbf168458";
+      url = "github:logos-co/logos-monero-node-module/559c917b58e7021dfcccab671d81e02fe41f8548";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.monerod_module.follows = "logos-monerod-module";
     };
     logos-monero-wallet-core-module = {
-      url = "github:logos-co/logos-monero-wallet-core-module/c513e58d05a08abfdb789e82c94bab052f3eb7e5";
+      url = "github:logos-co/logos-monero-wallet-core-module/b23632c79c40070df4516ca94f1c28e4f12b4d98";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.logos-monero-nix.follows = "logos-monero-nix";
       inputs.monero_node_module.follows = "logos-monero-node-module";
     };
     logos-monero-wallet-backend = {
-      url = "github:logos-co/logos-monero-wallet-backend/a17d0df6e7c89bb5a82ae196e7eb2f02599ae29a";
+      url = "github:logos-co/logos-monero-wallet-backend/96916f1210685eb53d90bc380dffe19ff4bfa17f";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.monero_node_module.follows = "logos-monero-node-module";
       inputs.monero_wallet_core_module.follows = "logos-monero-wallet-core-module";
     };
     logos-monero-wallet-cli = {
-      url = "github:logos-co/logos-monero-wallet-cli/fa4b388dd9d0dce63bb218cb5ea42f3fedf39369";
+      url = "github:logos-co/logos-monero-wallet-cli/2552c9a6be53c80f75917844ab701ff76f2badeb";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.monero_wallet_backend.follows = "logos-monero-wallet-backend";
     };
     logos-monero-wallet-ui = {
-      url = "github:logos-co/logos-monero-wallet-ui/b2e3c6a697751337bcc51a0965a23199ffee6730";
+      url = "github:logos-co/logos-monero-wallet-ui/f7ed5dfb219c4d66b713c3497c8b4cc1e24b63d2";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.monero_wallet_backend.follows = "logos-monero-wallet-backend";
     };
     logos-zebra-nix = {
-      url = "github:logos-co/logos-zebra-nix/f509508dd94ab2ea0ce8b4f2a0f62aa67e64779a";
+      url = "github:logos-co/logos-zebra-nix/d3894a2a4f5b61271cc277e2f7654ba1ca7a5f19";
       inputs.logos-nix.follows = "logos-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     logos-zebrad-module = {
-      url = "github:logos-co/logos-zebrad-module/3fd55426fa5ccddc9fee16f4b5e0d2f9bdc6eda6";
+      url = "github:logos-co/logos-zebrad-module/adc9bce832ae11f958fe6dae14357ce3f734a363";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.logos-zebra-nix.follows = "logos-zebra-nix";
     };
     logos-zebrad-ui = {
-      url = "github:logos-co/logos-zebrad-ui/1913534d3a9730bc1ef7e0dfcbd029e795ce983f";
+      url = "github:logos-co/logos-zebrad-ui/2159912f0efb40aabf17051170fe8db5ddc6711a";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.zebrad_module.follows = "logos-zebrad-module";
     };
     logos-zcash-node-module = {
-      url = "github:logos-co/logos-zcash-node-module/8c920084ee38e39825ddf0dadf71d1d19a9697e6";
+      url = "github:logos-co/logos-zcash-node-module/150c42450eece877a37946f5b58c91fa026ed86c";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.zebrad_module.follows = "logos-zebrad-module";
     };
     logos-zcash-wallet-core-module = {
-      url = "github:logos-co/logos-zcash-wallet-core-module/cd7a032a5edfa6cfb510d2ef7cdeb5b6f4a67271";
+      url = "github:logos-co/logos-zcash-wallet-core-module/b2a0b137425e9f92a75dd6f57b173e819df56cc9";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.zebrad_module.follows = "logos-zebrad-module";
     };
     logos-zcash-wallet-backend = {
-      url = "github:logos-co/logos-zcash-wallet-backend/fe8d6a1c3b15c3181780483db62423ed16d3bf16";
+      url = "github:logos-co/logos-zcash-wallet-backend/8656e94bd42beed2f84ad8e8edd5ff339cee22cb";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.zcash_node_module.follows = "logos-zcash-node-module";
       inputs.zcash_wallet_core_module.follows = "logos-zcash-wallet-core-module";
     };
     logos-zcash-wallet-cli = {
-      url = "github:logos-co/logos-zcash-wallet-cli/e4c311c8290d56c83c3e9baf5393b6e42da38f2b";
+      url = "github:logos-co/logos-zcash-wallet-cli/07e59da2267ceb96b973464f4fcabe7c65d7b8c0";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.zcash_wallet_backend.follows = "logos-zcash-wallet-backend";
     };
     logos-zcash-wallet-ui = {
-      url = "github:logos-co/logos-zcash-wallet-ui/dd72f454d2d0a5072d603776135156b3b396b2fd";
+      url = "github:logos-co/logos-zcash-wallet-ui/2db2e938ef15832c71dc2631813b87bac076d080";
+      inputs.logos-intents-module.follows = "logos-intents-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
       inputs.zcash_wallet_backend.follows = "logos-zcash-wallet-backend";
     };
@@ -623,12 +644,12 @@
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-view-module = {
-      url = "github:logos-co/logos-view-module/8fd4811489116b5e9522c70b8b820391bd203279";
+      url = "github:logos-co/logos-view-module/d71c09b6c9f2a484f0d6810251444e304712715c";
       inputs.logos-nix.follows = "logos-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     openmetrics-module = {
-      url = "github:logos-co/openmetrics-module/802012aabbc63e24755251e0b1419769dda68715";
+      url = "github:logos-co/openmetrics-module/f32ba0bed58134ed0c809f755396b1d5e9f57c56";
       inputs.logos-module-builder.follows = "logos-module-builder";
     };
     logos-libp2p-ui = {
@@ -638,7 +659,7 @@
       inputs.nix-bundle-lgx.follows = "nix-bundle-lgx";
     };
     logos-uplink-app = {
-      url = "github:logos-co/logos-uplink-app/c12bc3c8b72a092e024daee196149e604c7d36d3";
+      url = "github:logos-co/logos-uplink-app/bb4d4e18f3db1142fd8135cd26333e0c657561be";
       inputs.blockchain_module.follows = "logos-blockchain-module";
       inputs.lez_core.follows = "logos-execution-zone-module";
       inputs.logos-module-builder.follows = "logos-module-builder";
